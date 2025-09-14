@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WayMaker — Football Edition</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-transparent sticky-top py-3"
+    >
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <i class="bi bi-lightning-charge-fill fs-3 me-2 text-warning"></i>
+          <div>
+            <div style="line-height: 1">
+              <small class="text-muted">premium</small>
+            </div>
+            <strong>WayMaker</strong>
+          </div>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#products">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-3 position-relative">
+              <a
+                id="cartBtn"
+                class="btn btn-outline-light d-flex align-items-center position-relative"
+                href="#cartModal"
+                data-bs-toggle="modal"
+                style="background: rgba(255, 255, 255, 0.03)"
+              >
+                <i class="bi bi-cart3 me-2"></i>
+                <span>Cart</span>
+                <span class="badge bg-danger rounded-pill cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6 left">
+            <h1 class="display-5 fw-bold">
+              WayMaker — Football gear that performs.
+            </h1>
+            <p class="lead">
+              Premium football jerseys, boots, gloves and match balls — crafted
+              for champions and fans.
+            </p>
+            <div class="d-flex gap-2">
+              <a class="btn btn-primary btn-lg" href="#products">Shop Now</a>
+              <a class="btn btn-outline-light btn-lg" href="#about"
+                >Learn More</a
+              >
+            </div>
+            <div class="mt-4">
+              <small class=""
+                >Free shipping on orders over ₹2,000 • 30-day returns</small
+              >
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div
+              id="heroCarousel"
+              class="carousel slide shadow-sm rounded spotlight"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img
+                    src="https://images.unsplash.com/photo-1706675780107-7c43cc487928?q=80&w=1166&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 rounded"
+                    alt="stadium"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    class="d-block w-100 rounded"
+                    alt="boots"
+                  />
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide="prev"
+              >
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide="next"
+              >
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row text-center gy-3">
+          <div class="col-md-4">
+            <div class="p-3 rounded shadow-sm">
+              <i class="bi bi-speedometer2 fs-2 text-warning"></i>
+              <h6 class="mt-2 text-white">Performance First</h6>
+              <small class="">Engineered for speed and comfort.</small>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-3 rounded shadow-sm">
+              <i class="bi bi-award fs-2 text-warning"></i>
+              <h6 class="mt-2 text-white">Pro Quality</h6>
+              <small class="">Built to match pro expectations.</small>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="p-3 rounded shadow-sm">
+              <i class="bi bi-arrow-repeat fs-2 text-warning"></i>
+              <h6 class="mt-2 text-white">Easy Returns</h6>
+              <small class="">30-day returns & best-in-class support.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="py-5 bg-transparent">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 class="mb-0">Popular Football Picks</h3>
+          <div>
+            <button class="btn btn-outline-light btn-sm me-2" id="filterAll">
+              All
+            </button>
+            <button class="btn btn-outline-light btn-sm" id="filterJersey">
+              Jerseys
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="productGrid">
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="card product-card tilt p-2 h-100"
+              data-name="Home Jersey - Red"
+              data-price="1799"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1600288913870-f5008f7bd9af?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="product-img card-img-top"
+                alt="jersey red"
+              />
+              <div class="card-body">
+                <h6 class="card-title mb-1">Home Jersey - Red</h6>
+                <p class="text-muted mb-1">breathable • quick-dry</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="price">₹1,799</div>
+                  <button class="btn btn-sm btn-warning add-cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="card product-card tilt p-2 h-100"
+              data-name="StrikePro Boots"
+              data-price="4999"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="product-img card-img-top"
+                alt="boots"
+              />
+              <div class="card-body">
+                <h6 class="card-title mb-1">StrikePro Boots</h6>
+                <p class="mb-1">grip • lightweight</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="price">₹4,999</div>
+                  <button class="btn btn-sm btn-warning add-cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="card product-card tilt p-2 h-100"
+              data-name="Away Jersey - Blue"
+              data-price="1599"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1596728602615-0f2b2ca4ab93?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="product-img card-img-top"
+                alt="jersey blue"
+              />
+              <div class="card-body">
+                <h6 class="card-title mb-1">Away Jersey - Blue</h6>
+                <p class="mb-1">fan edition</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="price">₹1,599</div>
+                  <button class="btn btn-sm btn-warning add-cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="card product-card tilt p-2 h-100"
+              data-name="Pro Match Ball"
+              data-price="2499"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1589487391730-58f20eb2c308?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="product-img card-img-top"
+                alt="match ball"
+              />
+              <div class="card-body">
+                <h6 class="card-title mb-1">Pro Match Ball</h6>
+                <p class="mb-1">FIFA-certified feel</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="price">₹2,499</div>
+                  <button class="btn btn-sm btn-warning add-cart">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h3>About WayMaker</h3>
+            <p class="">
+              WayMaker is a football-first label focused on performance apparel
+              and footwear. Built with player feedback and crafted for everyday
+              champions.
+            </p>
+            <ul>
+              <li>Designed for movement</li>
+              <li>Eco-aware fabrics</li>
+              <li>Made to last</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+              <img
+                src="https://images.unsplash.com/photo-1748112202471-8aab237fc7f7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="team"
+                class="w-100 h-100 object-fit-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-transparent">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h4>Get in touch</h4>
+            <p class="">
+              Questions about sizing, wholesale, or custom kits? Drop us a line.
+            </p>
+            <form id="contactForm">
+              <div class="mb-3">
+                <input class="form-control" placeholder="Your name" required />
+              </div>
+              <div class="mb-3">
+                <input
+                  class="form-control"
+                  placeholder="Email"
+                  type="email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+              <button class="btn btn-warning">Send</button>
+            </form>
+          </div>
+          <div class="col-md-6 d-none d-md-block">
+            <div class="h-100 d-flex align-items-center justify-content-center">
+              <div class="text-center text-muted">
+                <i class="bi bi-envelope-paper fs-1"></i>
+                <p class="mt-3">support@waymaker.example</p>
+                <p>Mon — Fri, 9am — 6pm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>WayMaker</h5>
+            <p class="text-muted">Move fast. Play fair. Look sharp.</p>
+            <div class="social">
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-facebook"></i></a>
+            </div>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <small>© WayMaker — 2025. All rights reserved.</small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white">
+          <div class="modal-header">
+            <h5 class="modal-title">Your Cart</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body" id="cartBody">
+            <p class="text-muted">Your cart is empty.</p>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">
+              Close
+            </button>
+            <button class="btn btn-warning" id="checkoutBtn">Checkout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/MotionPathPlugin.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

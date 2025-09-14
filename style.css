@@ -1,0 +1,23 @@
+*{
+      :root{--accent:#0d6efd;--dark:#0b1220}
+      body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#0f1724; color:#eef2ff}
+      a { text-decoration: none; }
+      .navbar-brand strong{color:var(--accent)}
+      .hero{background: linear-gradient(180deg, rgba(13,110,253,0.06), rgba(0,0,0,0.0)); padding:4rem 0}
+      .hero .left { color: #e7eefc; }
+      .card.product-card { border:0; transform-origin:center center; background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); color:#fff }
+      .card .price{font-weight:700}
+      .badge-new{background:#198754}
+      .footer{background:#071022;color:#9fb0d6;padding:3rem 0}
+      .social a{color:#9fb0d6;margin-right:12px}
+      .cart-count{position:absolute;top:6px;right:6px;font-size:11px}
+      .cursor-pointer{cursor:pointer}
+      /* 3D tilt helpers */
+      .tilt { transform-style: preserve-3d; backface-visibility: hidden; will-change: transform; perspective: 1200px; }
+      .product-img { height:200px; object-fit:cover; border-radius:8px; }
+      /* hero canvas wrapper */
+      #threeWrapper { width:100%; height:320px; border-radius:12px; overflow:hidden; background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.15)); }
+      .spotlight { filter: drop-shadow(0 6px 24px rgba(13,110,253,0.25)); }
+      /* contact */
+      input::placeholder, textarea::placeholder { color: #9fb0d6; opacity:0.9; }
+    }
